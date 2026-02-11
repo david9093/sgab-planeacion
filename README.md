@@ -9,3 +9,5 @@ Este repositorio contiene la documentación técnica y la planeación inicial pa
 
 ## Objetivo del Repositorio
 Demostrar la capacidad de análisis, estimación y gestión de riesgos aplicando fundamentos de Ingeniería de Software antes de iniciar la fase de codificación.
+
+![Diagrama de Contexto](diagrams/contexto.png)
