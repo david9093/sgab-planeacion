@@ -1,49 +1,30 @@
 # 05. Definición del Alcance
 
 ## Funcionalidades Incluidas (In Scope)
-* Gestión de usuarios (Admin, Profe, Alumno).
-* Alta, baja y modificación de materias.
-* Captura de calificaciones por parciales.
-* Consulta de historial académico (Kardex).
+El sistema **SGAB v1.0** incluirá estrictamente:
+1.  **Autenticación:** Inicio de sesión seguro para 3 roles.
+2.  **Administración:** Gestión de ciclos escolares, materias, alumnos y docentes.
+3.  **Operación Docente:** Listado de grupos asignados y captura de calificaciones parciales/finales.
+4.  **Operación Alumno:** Consulta de historial académico (Kardex) y boleta del ciclo actual.
+5.  **Cálculos:** Promedio automático por materia y general.
 
 ## Funcionalidades Excluidas (Out of Scope)
-* Pagos de colegiaturas en línea.
-* Facturación electrónica.
-* Aplicación móvil nativa (iOS/Android).
-* Integración con bancos.
+Las siguientes características **NO** se desarrollarán en esta fase:
+1.  Módulo de Finanzas (Pagos, colegiaturas, facturación).
+2.  Control de Asistencia diaria.
+3.  Trámites en línea (Constancias, inscripciones automáticas).
+4.  Aplicación Móvil Nativa (Android/iOS).
 
-## Ejemplo de Scope Creep
-**Situación:** A mitad del desarrollo, el cliente solicita que el sistema envíe SMS a los padres cuando el alumno falta.
-**Impacto:** Esto requiere contratar una API de terceros (costo extra) y programar nuevos módulos de notificación, retrasando la entrega 2 semanas.
-**Decisión:** Se rechaza para la versión 1.0 y se documenta para una futura actualización.
-## Ejemplo de Scope Creep (Esquema Visual)
+## Suposiciones
+* La carga inicial de datos (migración de Excel a BD) no es parte del software, es un servicio aparte.
+* El sistema será monolingüe (Español).
 
-Este esquema representa cómo una funcionalidad no planificada ("Notificaciones") crece descontroladamente, poniendo en riesgo la fecha de entrega original.
+## Ejemplo de "Scope Creep" y su Impacto
+**Escenario:**
+A mitad del desarrollo, el coordinador solicita: *"¿Podríamos agregar un módulo para que los alumnos suban sus comprobantes de pago escaneados?"*
 
-```text
-LÍNEA DE TIEMPO DEL PROYECTO (4 Semanas)
-----------------------------------------
-
-[ INICIO ] ---------------------------------------------------------> [ ENTREGA FINAL ]
-    |
-    |   Semana 1: Solicitud Inicial
-    |   "Solo queremos que el sistema envíe un correo
-    |    cuando se suba una calificación."
-    |   (Impacto: Bajo - 2 horas de trabajo)
-    |
-    v
-    |   Semana 2: Primer "Scope Creep"
-    |   "Ya que envía correos... ¿podría enviar también
-    |    un SMS al celular de los padres?"
-    |   (Impacto: Medio - Requiere contratar API externa + 10 horas)
-    |
-    v
-    |   Semana 3: Segundo "Scope Creep" (Punto crítico)
-    |   "¿Y si mejor hacemos una App móvil para que les llegue
-    |    la notificación push directa?"
-    |   (Impacto: CRÍTICO - Requiere desarrollo móvil completo)
-    |
-    v
-[ RESULTADO ]
-El proyecto se retrasa 2 meses o se entrega incompleto por intentar
-abarcar funcionalidades no definidas en el alcance original.
+**Análisis de Impacto:**
+* **Almacenamiento:** Requiere gestionar archivos binarios (imágenes/PDFs), impactando el espacio en servidor.
+* **Seguridad:** Requiere validación de archivos para evitar virus.
+* **Tiempo:** Añade aproximadamente **18 horas** de desarrollo y pruebas.
+* **Decisión:** **RECHAZADO** para la v1.0. Se agenda para v2.0.

@@ -1,13 +1,13 @@
-# Planeación: Sistema de Gestión Académica Básico (SGAB)
+# Sistema de Gestión Académica Básico (SGAB)
 
-**Integrantes del equipo:**
-* Lerma Aguilar Axel Yahir
-* NUA: 148041
+## Integrantes
+* David Alejandro Juarez Franco
+  Nua:148047
 
 ## Descripción
-Este repositorio contiene la documentación técnica y la planeación inicial para el desarrollo del SGAB, un sistema web diseñado para administrar alumnos, materias, calificaciones y usuarios en una institución educativa.
+Sistema web para administrar alumnos, materias, calificaciones y usuarios de una institución educativa pequeña.
 
-## Objetivo del Repositorio
-Demostrar la capacidad de análisis, estimación y gestión de riesgos aplicando fundamentos de Ingeniería de Software antes de iniciar la fase de codificación.
+## Objetivo del repositorio
+Documentar la planeación inicial del proyecto aplicando fundamentos de ingeniería de software (alcance, riesgos, estimación y calidad) antes de la programación.
 
-![Diagrama de Contexto](diagrams/contexto.png)
+![Diagrama de README](diagrams/contexto.png)
